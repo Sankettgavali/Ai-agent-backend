@@ -1,0 +1,186 @@
+{
+  "track_order": {
+    "get_order_status": {
+      "pulls": 1,
+      "reward": 1
+    },
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "refund_request": {
+    "create_refund_ticket": {
+      "pulls": 0,
+      "reward": 0
+    },
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Add two numbers": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Addition": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "get_sum": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "calculate sum": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "get_time": {
+    "get_time": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "check_order_status": {
+    "get_order_status": {
+      "pulls": 0,
+      "reward": 0
+    },
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    },
+    "create_refund_ticket": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Check Order Status": {
+    "get_order_status": {
+      "pulls": 0,
+      "reward": 0
+    },
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "get_order_status": {
+    "get_order_status": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "get_order_location": {
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "get order location": {
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Get the sum of two numbers": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "order location": {
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Calculate sum": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "order status": {
+    "get_order_status": {
+      "pulls": 0,
+      "reward": 0
+    },
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Find out the working hours of the support team.": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Get support working time": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "find_support_hours": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "calculate_sum": {
+    "get_sum": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "find_support_availability": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "find_customer_support_availability": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "get_customer_support_availability": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Connect user to support": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "contact_support": {
+    "contact_support": {
+      "pulls": 0,
+      "reward": 0
+    }
+  },
+  "Check order status": {
+    "get_order_status": {
+      "pulls": 0,
+      "reward": 0
+    },
+    "get_order_location": {
+      "pulls": 0,
+      "reward": 0
+    }
+  }
+}
